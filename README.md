@@ -1,97 +1,117 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Oiii!+Eu+sou+a+Vivian+%F0%9F%91%8B;T%C3%A9cnica+em+Inform%C3%A1tica;Dev+Web+%7C+Game+Dev+%7C+Arte+3D" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF9A00&center=true&vCenter=true&width=600&lines=Oiii!+Eu+sou+a+Vivian+%F0%9F%91%8B;T%C3%A9cnica+em+Inform%C3%A1tica;Dev+Web+%7C+Game+Dev+%7C+Pixel+Art" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  Apaixonada por desenvolvimento web, criação de jogos, modelagem 3D e análise computacional de textos. Aqui reúno meus projetos práticos, experimentos criativos e estudos em computação.
+  Apaixonada por desenvolvimento web, criação de jogos, pixel art e análise computacional de textos. Aqui reúno meus projetos práticos, experimentos criativos e estudos em computação.
 </p>
 
 <div align="center">
   <a href="https://linkedin.com/in/vivian-santos-carvalho-4a6243422" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="28" alt="LinkedIn" />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=FF9A00&logoColor=181717&style=for-the-badge" height="28" alt="LinkedIn" />
   </a>
   <a href="mailto:vivian.santos.carvalho00@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="28" alt="Gmail" />
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=EE6200&logoColor=white&style=for-the-badge" height="28" alt="Gmail" />
   </a>
   <a href="https://github.com/VivianSCarvalho" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="28" alt="GitHub" />
+    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=FBA17E&logoColor=181717&style=for-the-badge" height="28" alt="GitHub" />
   </a>
 </div>
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 🧡 Estatísticas & Contribuições
 
 <div align="center">
   <a href="https://github.com/VivianSCarvalho">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=VivianSCarvalho&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=VivianSCarvalho&show_icons=true&include_all_commits=true&count_private=true&title_color=FF9A00&icon_color=EE6200&text_color=FBA17E&bg_color=00000000&border_color=FBA17E"/>
   </a>
   <a href="https://github.com/VivianSCarvalho">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VivianSCarvalho&layout=compact&langs_count=8&theme=radical"/>
+    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VivianSCarvalho&layout=compact&langs_count=8&title_color=FF9A00&text_color=FBA17E&bg_color=00000000&border_color=FBA17E"/>
   </a>
 </div>
 
----
-
-### 🛠️ Stack & Ferramentas
+<br>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" title="Python" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" title="JavaScript" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" title="C" alt="C" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" title="HTML5" alt="HTML5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" title="CSS3" alt="CSS3" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" title="Bootstrap" alt="Bootstrap" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" title="Node.js" alt="Node.js" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" title="Express" alt="Express" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" title="MySQL" alt="MySQL" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" title="MongoDB" alt="MongoDB" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-original.svg" height="40" title="Sequelize" alt="Sequelize" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="40" title="Godot Engine" alt="Godot" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" title="Blender" alt="Blender" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" title="Git" alt="Git" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VivianSCarvalho/VivianSCarvalho/output/github-contribution-grid-snake-orange-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VivianSCarvalho/VivianSCarvalho/output/github-contribution-grid-snake-orange.svg">
+    <img alt="Animação da cobra em tons de laranja nas contribuições do GitHub" src="https://raw.githubusercontent.com/VivianSCarvalho/VivianSCarvalho/output/github-contribution-grid-snake-orange.svg">
+  </picture>
 </div>
 
 ---
 
-### 🎮 Destaque Principal — CapyGame (TCC)
+### 🧡 Projetos
 
 <table>
   <tr>
-    <td width="160" align="center">
-      <img src="assets/capygame.gif" width="140" alt="Personagem principal do CapyGame" />
+    <td width="180" align="center">
+      <img src="capygame.gif" width="160" alt="CapyGame"/>
     </td>
     <td>
-      <strong><a href="https://github.com/VivianSCarvalho">CapyGame</a></strong><br>
-      Jogo desenvolvido como Trabalho de Conclusão de Curso, unindo programação de mecânicas interativas, pixel art autoral e direção visual.<br><br>
-      <code>Godot Engine</code> <code>GDScript</code> <code>Aseprite</code>
+      <strong>🎮 CapyGame</strong>
+      <br/>
+      <sub>Trabalho de Conclusão de Curso</sub>
+      <br/><br/>
+      Jogo desenvolvido com Godot, unindo programação de mecânicas interativas, pixel art autoral e direção visual.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Godot-FF9A00?style=flat-square&logo=godotengine&logoColor=181717"/>
+      <img src="https://img.shields.io/badge/GDScript-EE6200?style=flat-square&logo=godotengine&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Aseprite-FBA17E?style=flat-square&logo=aseprite&logoColor=181717"/>
     </td>
   </tr>
 </table>
 
-### 🚀 Outros Projetos
+<br/>
 
-- **[Biblioteca Eroy](https://github.com/VivianSCarvalho/BiblioEroy)** — Sistema completo de gestão de biblioteca com autenticação de usuários, controle de empréstimos e upload de arquivos (`Node.js`, `Express`, `MySQL`, `Sequelize`, `Bootstrap`).
+<table>
+  <tr>
+    <td width="180" align="center">
+      <img src="https://skillicons.dev/icons?i=nodejs,mysql" width="100" alt="Node.js e MySQL"/>
+    </td>
+    <td>
+      <strong>📚 Biblioteca Eroy</strong>
+      <br/>
+      <sub>Sistema de gerenciamento de biblioteca</sub>
+      <br/><br/>
+      Aplicação web com autenticação de usuários, controle de empréstimos e upload de arquivos.
+      <br/><br/>
+      <a href="https://github.com/VivianSCarvalho/BiblioEroy">
+        <img src="https://img.shields.io/badge/Ver_projeto-FF9A00?style=flat-square&logo=github&logoColor=181717"/>
+      </a>
+      <br/>
+      <sub>Node.js · Express · MySQL · Sequelize · Bootstrap</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📌 No que estou focada agora
+### Tecnologias & Ferramentas
 
-- 💻 **Full-Stack Web:** Arquitetura de aplicações com Node.js e bancos de dados relacionais e NoSQL.
-- 🎮 **Game Dev & Arte:** Desenvolvimento de jogos na Godot, sprites em pixel art no Aseprite e modelagem 3D no Blender.
-- 📚 **Computação:** Aprofundando algoritmos, estruturas de dados e análise textual em Python.
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,js,html,css,bootstrap,nodejs,express"/>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+
+<img src="https://skillicons.dev/icons?i=godot"/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌱 Atualmente explorando
+
+Desenvolvimento Full-Stack · Game Development ·
+Algoritmos · Análise Computacional de Textos
+
+</div>
